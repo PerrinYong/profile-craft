@@ -1,0 +1,40 @@
+platform: github
+profile_url: ""
+repository_path: ""
+
+primary_audience: []
+goals: []
+content_change_scope: "content-and-style" # audit-only | style-only | content-and-style
+
+identity:
+  public_name: ""
+  primary_role: ""
+  durable_value_proposition: ""
+  current_direction: ""
+
+proof:
+  career: []
+  projects: []
+  capabilities: []
+  content_or_community: []
+
+content_pillars: []
+next_actions: []
+
+visual:
+  personality_words: []
+  preferred_style: []
+  disliked_style: []
+  reference_profiles: []
+  existing_assets: []
+
+public_links: []
+private_or_forbidden: []
+
+publish_authority:
+  edit_local_files: false
+  commit: false
+  push: false
+  create_pull_request: false
+  merge: false
+  edit_external_profile_fields: false

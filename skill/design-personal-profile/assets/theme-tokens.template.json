@@ -1,0 +1,41 @@
+{
+  "personality": ["clear", "credible", "restrained"],
+  "colors": {
+    "dark": {
+      "background": "#0d1117",
+      "surface": "#161b22",
+      "text": "#f0f6fc",
+      "mutedText": "#8b949e",
+      "structure": "#7d8590",
+      "accent": "#58a6ff",
+      "rareAccent": "#c6a96a"
+    },
+    "light": {
+      "background": "#ffffff",
+      "surface": "#f6f8fa",
+      "text": "#1f2328",
+      "mutedText": "#636c76",
+      "structure": "#8c959f",
+      "accent": "#0969da",
+      "rareAccent": "#9c7c58"
+    }
+  },
+  "geometry": {
+    "lineWeight": 1,
+    "radius": 12,
+    "iconContainer": 48,
+    "sectionGap": "large",
+    "contentAlignment": "left"
+  },
+  "motion": {
+    "purpose": "real project or contribution state",
+    "speed": "slow",
+    "intensity": "subtle"
+  },
+  "avoid": [
+    "unrelated neon effects",
+    "mixed icon systems",
+    "tiny text inside images",
+    "decorative dashboards"
+  ]
+}

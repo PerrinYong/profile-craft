@@ -1,0 +1,8 @@
+node_modules/
+profile-report/
+test-report/
+screenshots/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

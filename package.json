@@ -1,0 +1,13 @@
+{
+  "name": "profile-craft",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Agent-ready tools for designing and validating personal profiles.",
+  "scripts": {
+    "test": "python -m unittest discover -s tests -v",
+    "render": "node skill/design-personal-profile/scripts/render_profile.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "ProfileCraft"
+  short_description: "Design evidence-led personal profiles"
+  default_prompt: "Use $design-personal-profile to audit and improve my personal profile with evidence-led positioning, visual design, and real-platform validation."

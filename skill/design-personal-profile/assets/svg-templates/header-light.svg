@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" role="img" aria-labelledby="title description">
+  <title id="title">Personal profile header starter</title>
+  <desc id="description">A restrained light header with placeholder identity text and an abstract structural path.</desc>
+  <rect width="1200" height="240" rx="18" fill="#f6f8fa"/>
+  <rect x="1" y="1" width="1198" height="238" rx="17" fill="none" stroke="#d0d7de"/>
+  <g font-family="Inter, ui-sans-serif, system-ui, sans-serif">
+    <text x="72" y="94" fill="#1f2328" font-size="34" font-weight="700" letter-spacing="8">PUBLIC NAME</text>
+    <text x="72" y="134" fill="#636c76" font-size="16" letter-spacing="3">PRIMARY IDENTITY</text>
+    <text x="72" y="180" fill="#8c959f" font-size="12" letter-spacing="2">PROMISE · PROOF · ACTION</text>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M690 174 810 126 928 126 1048 76 1130 76" stroke="#d0d7de"/>
+    <path d="M690 174 830 174 930 126 1048 126 1130 76" stroke="#8c959f"/>
+    <path d="M830 174v28m218-76v40m82-90v126" stroke="#d0d7de"/>
+    <circle cx="930" cy="126" r="5" fill="#9c7c58" stroke="none"/>
+    <circle cx="1130" cy="76" r="4" fill="#5d7b8a" stroke="none"/>
+  </g>
+</svg>
