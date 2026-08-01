@@ -20,6 +20,10 @@ It grew out of a real multi-round GitHub Profile redesign where attractive ideas
 - Desktop/mobile and dark/light Playwright rendering
 - Reusable briefs, review logs, README structures, SVG starters, and workflow templates
 
+The bundled CI workflow is shipped as a template at
+`skill/design-personal-profile/assets/workflows/profilecraft-ci.yml`. Copy it to
+`.github/workflows/ci.yml` when GitHub Actions is available for the repository.
+
 ## Core model
 
 ```text

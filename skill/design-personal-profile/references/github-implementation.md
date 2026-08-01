@@ -97,7 +97,7 @@ output
 
 The README references raw files from `output`; it is not itself published to `output`.
 
-Use the template at `assets/workflows/contribution-snake.yml`. Pin third-party Actions to reviewed commit SHAs before production use, keep permissions minimal, and let the output branch contain only generated artifacts.
+Use the template at `assets/workflows/contribution-snake.yml`. It ships with reviewed commit pins; review and update those pins deliberately rather than replacing them with floating tags. Keep permissions minimal, and let the output branch contain only generated artifacts.
 
 ## SVG quality
 
