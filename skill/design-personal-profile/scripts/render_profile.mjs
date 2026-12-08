@@ -28,9 +28,25 @@ async function scrollForLazyImages(page) {
     const distance = Math.max(window.innerHeight * 0.8, 400);
     for (let y = 0; y < document.body.scrollHeight; y += distance) {
       window.scrollTo(0, y);
-      await new Promise((resolve) => setTimeout(resolve, 60));
+      await new Promise((resolve) => setTimeout(resolve, 80));
     }
     window.scrollTo(0, 0);
+    const root = document.querySelector('article.markdown-body') || document.querySelector('main') || document.body;
+    const images = [...root.querySelectorAll('img')];
+    await Promise.all(
+      images.map((img) => {
+        if (img.complete && img.naturalWidth > 0) return Promise.resolve();
+        return new Promise((resolve) => {
+          const timer = setTimeout(resolve, 8000);
+          const done = () => {
+            clearTimeout(timer);
+            resolve();
+          };
+          img.addEventListener('load', done, { once: true });
+          img.addEventListener('error', done, { once: true });
+        });
+      }),
+    );
   });
 }
 
