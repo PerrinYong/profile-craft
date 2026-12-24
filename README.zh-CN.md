@@ -16,6 +16,8 @@
 
 *上图：由 `render_profile.mjs` 对线上真实主页 [github.com/PerrinYong](https://github.com/PerrinYong) 自动采集的四态渲染快照（`desktop-dark`、`desktop-light`、`mobile-dark`、`mobile-light`），同步检测破图、移动端横向溢出、标题纵坐标与亮暗主题对比度。*
 
+> **在线画廊与收藏备查**：可直接浏览 **[四态渲染交互展示页 (`perrinyong.github.io/profile-craft`)](https://perrinyong.github.io/profile-craft/)**；计划后续整理 GitHub 主页或个人作品集时，欢迎先点右上角 ⭐ **[Star 收藏本工具包](https://github.com/PerrinYong/profile-craft)**。
+
 ## 为什么不做另一个「主页徽章生成器」？
 
 GitHub 上大多数主页工具都在生成同质化的统计卡片、连续提交火焰图与动态打字横幅——不仅千人一面，而且极易因第三方外部卡片服务宕机而满屏破图。ProfileCraft 解决的是另一件事：**把真实的工程代表作与技术主线，收敛成经得起手机窄屏、深浅色切换与同行审视的高信噪比名片。**
@@ -93,6 +95,12 @@ python -m unittest discover -s tests -v
 python skill/design-personal-profile/scripts/verify_links.py README.md
 python skill/design-personal-profile/scripts/audit_profile.py README.md --strict
 ```
+
+## 关联工具与支持
+
+- **[PerrinYong/jops-for-jenkins](https://github.com/PerrinYong/jops-for-jenkins)**：面向 AI Agent 的 Jenkins CI/CD 工程 Skill 与零依赖 Go CLI `jops`（[设计文章刊载于 `jenkins.io/blog` 官方博客](https://www.jenkins.io/blog/2026/12/23/why-ai-agents-still-need-jenkins/)）。
+- **[CrewBeeLab/CrewBee](https://github.com/CrewBeeLab/CrewBee)**：面向 OpenCode 起步的可复用多 Agent Team 资产与独立审查系统。
+- 如果 ProfileCraft 帮你理清了个人主页结构或排查了深浅色/移动端排版问题，欢迎点亮右上角 ⭐ **[GitHub Star](https://github.com/PerrinYong/profile-craft)** 支持项目持续迭代。
 
 ## 开源协议
 
