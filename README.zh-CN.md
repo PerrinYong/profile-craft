@@ -86,7 +86,7 @@ node skill/design-personal-profile/scripts/render_profile.mjs \
 - **真实重构复盘档案与精选案例库**（含被推翻的方案与取舍边界 [`perrinyong-case-study.md`](skill/design-personal-profile/references/perrinyong-case-study.md)）
 - **开箱模板**：定位简报模板、评审记录表、README 骨架、双主题 SVG 起步模板与 GitHub Actions 工作流
 
-关于作者的更多跨平台软件工程、可靠 Agent 系统与公开知识网络实践，可延伸阅读 [石心（Perrin Yong）的个人博客与知识网络 pystone.net](https://www.pystone.net/profile/)。
+关于作者的更多跨平台软件工程、可靠 Agent 系统与公开知识网络实践，可延伸阅读 [石心（Perrin Yong）的个人博客与知识网络 perrinyong.com](https://perrinyong.com/profile/)。
 
 ## 本地测试与自检
 

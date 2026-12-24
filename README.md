@@ -148,7 +148,7 @@ The skill loads detailed reference modules on demand:
 - [`perrinyong-case-study.md`](skill/design-personal-profile/references/perrinyong-case-study.md) — Full multi-round redesign record, including discarded drafts
 - [`review-checklist.md`](skill/design-personal-profile/references/review-checklist.md) & [`privacy-and-publication.md`](skill/design-personal-profile/references/privacy-and-publication.md)
 
-For broader context on the author's engineering work and public knowledge network, see [Perrin Yong's Profile & Essays on pystone.net](https://www.pystone.net/en/profile/).
+For broader context on the author's engineering work and public knowledge network, see [Perrin Yong's Profile & Essays on perrinyong.com](https://perrinyong.com/en/profile/).
 
 ## Validation
 
