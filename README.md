@@ -170,6 +170,7 @@ A profile page is a **comprehension and conversion layer**, not a standalone tra
 
 - **[PerrinYong/jops-for-jenkins](https://github.com/PerrinYong/jops-for-jenkins)**: Agent-first Jenkins CI/CD Skill, Plugin, and zero-dependency Go CLI (`jops`), featured on [`jenkins.io/blog`](https://www.jenkins.io/blog/2026/12/23/why-ai-agents-still-need-jenkins/).
 - **[CrewBeeLab/CrewBee](https://github.com/CrewBeeLab/CrewBee)**: Reusable multi-agent Team definition and isolated review system for OpenCode.
+- **[PerrinYong/awesome-cli-for-agents](https://github.com/PerrinYong/awesome-cli-for-agents)**: Curated directory of 87 agent-friendly CLI tools, headless micro-engines, and shell output compressors ([searchable web directory](https://perrinyong.github.io/awesome-cli-for-agents/)).
 - If ProfileCraft helped clean up or verify your developer profile, please consider giving it a ⭐ **[Star on GitHub](https://github.com/PerrinYong/profile-craft/stargazers)** so other developers can find it.
 
 ## License
