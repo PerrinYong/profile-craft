@@ -100,6 +100,7 @@ python skill/design-personal-profile/scripts/audit_profile.py README.md --strict
 
 - **[PerrinYong/jops-for-jenkins](https://github.com/PerrinYong/jops-for-jenkins)**：面向 AI Agent 的 Jenkins CI/CD 工程 Skill 与零依赖 Go CLI `jops`（[设计文章刊载于 `jenkins.io/blog` 官方博客](https://www.jenkins.io/blog/2026/12/23/why-ai-agents-still-need-jenkins/)）。
 - **[CrewBeeLab/CrewBee](https://github.com/CrewBeeLab/CrewBee)**：面向 OpenCode 起步的可复用多 Agent Team 资产与独立审查系统。
+- **[PerrinYong/awesome-cli-for-agents](https://github.com/PerrinYong/awesome-cli-for-agents)**：精选 87 个面向 AI Coding Agent 的低 Token 命令行工具、无头微引擎与输出压缩器（附[在线可筛选目录](https://perrinyong.github.io/awesome-cli-for-agents/)）。
 - 如果 ProfileCraft 帮你理清了个人主页结构或排查了深浅色/移动端排版问题，欢迎点亮右上角 ⭐ **[GitHub Star](https://github.com/PerrinYong/profile-craft)** 支持项目持续迭代。
 
 ## 开源协议
